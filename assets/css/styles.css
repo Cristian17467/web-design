@@ -1,187 +1,444 @@
-/* Reset básico */
+/* RESET */
+
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
-/* Estilos generales de la página */
-.page{
-    font-family: Arial, Helvetica, sans-serif;
-    background-color:#f4f6f9;
-    color:#333;
+body{
+font-family: "Segoe UI", sans-serif;
 }
 
-/* ---------------- NAVBAR ---------------- */
+
+/* NAVBAR */
 
 .header{
-    background:#e9ecef;
-    border-bottom:1px solid #cfd4da;
-    padding:10px 0;
+background:white;
+border-bottom:1px solid #ddd;
+padding:15px 40px;
 }
 
 .navbar{
-    width:90%;
-    margin:auto;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+
+width:100%;
+background:#ffffff;
+
+padding:15px 40px;
+
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+
+}
+
+.nav-container{
+
+display:flex;
+
+align-items:center;
+
+gap:40px;
+
 }
 
 .logo{
-    font-size:18px;
-    font-weight:bold;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+font-size:20px;
+
+font-weight:700;
+
+color:#1f2937;
+
+}
+
+.logo-img{
+
+width:40px;
+height:40px;
+
+object-fit:contain;
+
 }
 
 .navbar__menu{
-    list-style:none;
-    display:flex;
+display:flex;
+list-style:none;
+gap:30px;
 }
 
-.menu__item{
-    margin-left:15px;
+.menu-list{
+
+display:flex;
+
+list-style:none;
+
+gap:25px;
+
+margin:0;
+padding:0;
+
 }
 
-.menu__link{
-    text-decoration:none;
-    padding:8px 15px;
-    border:1px solid #cfd4da;
-    background:#f8f9fa;
-    color:#333;
-    border-radius:4px;
-    transition:0.3s;
+.menu-link{
+
+text-decoration:none;
+
+color:#374151;
+
+font-weight:500;
+
+padding:8px 14px;
+
+border-radius:6px;
+
+transition:0.3s;
+
 }
 
-.menu__link:hover{
-    background:#dee2e6;
+.menu-link:hover{
+
+background:#f3f4f6;
+
 }
 
-/* ---------------- MAIN ---------------- */
+/* HERO BACKGROUND */
 
-.main-content{
-    padding:40px 20px;
+.hero{
+
+min-height:100vh;
+
+background-image:url("/assets/img/Fondo.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:flex-start;
+
+padding-top:30px;
+
 }
 
-/* título principal */
+/* TITULO */
+
 .section-title{
-    text-align:center;
-    font-size:30px;
-    margin-bottom:30px;
+
+font-size:36px;
+font-weight:700;
+color:white;
+
+margin-top:20px;
+margin-bottom:20px;
+
+
+text-shadow:0 2px 10px rgba(0,0,0,0.3);
+
 }
 
-/* ---------------- FORM CARD ---------------- */
+.register-section{
+
+margin-top:10px;
+
+}
+
+
+/* FORM CARD */
 
 .form-card{
-    width:400px;
-    margin:auto;
-    background:white;
-    border:1px solid #dcdcdc;
-    padding:30px;
-    border-radius:6px;
-    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+
+width:90%;
+max-width:480px;
+
+padding:40px;
+
+border-radius:25px;
+
+background:linear-gradient(
+145deg,
+rgba(255,255,255,0.85),
+rgba(220,235,245,0.85)
+);
+
+backdrop-filter:blur(20px);
+
+box-shadow:0 20px 40px rgba(0,0,0,0.25);
+
 }
 
-/* encabezado */
+
+/* FORM HEADER */
+
 .form-card__header{
-    text-align:center;
-    margin-bottom:20px;
+text-align:center;
+margin-bottom:25px;
 }
 
 .form-title{
-    font-size:24px;
-    margin-bottom:5px;
+font-size:26px;
+font-weight:700;
 }
 
 .form-subtitle{
-    color:#6c757d;
+color:#666;
+margin-top:5px;
 }
 
-/* ---------------- FORMULARIO ---------------- */
 
-.form-group{
-    border:none;
-}
+/* FORM FIELDS */
 
 .form-field{
-    margin-bottom:18px;
+margin-bottom:18px;
 }
 
 .form-label{
-    display:block;
-    margin-bottom:6px;
-    font-weight:600;
+
+font-weight:600;
+font-size:14px;
+
+margin-bottom:6px;
+
+display:block;
+
+margin-left:8px;
+
 }
 
-/* contenedor del input */
+/* INPUTS */
+
 .input-container{
-    display:flex;
-    align-items:center;
-    border:1px solid #ced4da;
-    border-radius:4px;
-    padding:8px;
-    background:#fff;
+
+display:flex;
+align-items:center;
+
+background:rgba(255,255,255,0.85);
+
+border-radius:40px;
+
+padding:14px 22px;
+
+border:2px solid rgba(255,255,255,0.6);
+
+transition:0.3s;
+
 }
 
-/* iconos */
+.input-container:focus-within{
+
+border-color:#3b82f6;
+
+box-shadow:
+0 0 0 4px rgba(59,130,246,0.15);
+
+}
+
 .input-icon{
-    margin-right:8px;
-    font-size:16px;
+
+font-size:22px;
+
+margin-right:10px;
+
+color:#6b7280;
+
 }
 
-/* inputs */
+
+
 .form-input{
-    border:none;
-    outline:none;
-    width:100%;
-    font-size:14px;
+
+border:none;
+
+outline:none;
+
+width:100%;
+
+font-size:14px;
+
+background:transparent;
+
+margin-left:5px;
+
 }
 
-/* botón mostrar contraseña */
+
+/* PASSWORD BUTTON */
+
 .show-password{
-    background:none;
-    border:none;
-    color:#6c757d;
-    cursor:pointer;
+
+margin-left:10px;
+
+background:none;
+
+border:none;
+
+font-size:13px;
+
+color:#666;
+
+cursor:pointer;
+
 }
 
-/* ---------------- BOTONES ---------------- */
+.show-icon{
 
-.form-actions{
-    margin-top:10px;
+margin-left:10px;
+
+cursor:pointer;
+
+color:#6b7280;
+
 }
+
+/* BUTTON */
 
 .btn{
-    width:100%;
-    padding:12px;
-    border:none;
-    border-radius:4px;
-    font-size:16px;
-    cursor:pointer;
+
+width:100%;
+
+border:none;
+
+padding:14px;
+
+border-radius:30px;
+
+font-size:16px;
+
+cursor:pointer;
+
 }
 
-/* botón estilo bootstrap */
+
+/* GRADIENT BUTTON */
+
 .btn-primary{
-    background:#0d6efd;
-    color:white;
-    transition:0.3s;
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+border-radius:40px;
+
+background:linear-gradient(
+90deg,
+#1d6ae5,
+#2ec4b6
+);
+
+color:white;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+box-shadow:
+0 10px 20px rgba(0,0,0,0.25);
+
+transition:0.3s;
+
 }
 
 .btn-primary:hover{
-    background:#0b5ed7;
+
+transform:translateY(-2px);
+
 }
 
-/* ---------------- FOOTER FORM ---------------- */
+
+/* FOOTER */
 
 .form-footer{
-    margin-top:20px;
-    text-align:center;
+
+text-align:center;
+
+margin-top:18px;
+
 }
 
 .login-link{
-    text-decoration:none;
-    color:#0d6efd;
+
+color:#1d6ae5;
+
+cursor:pointer;
+
 }
 
-.login-link:hover{
-    text-decoration:underline;
+@media (max-width: 768px){
+
+.nav-container{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+.menu-list{
+gap:15px;
+}
+
+.section-title{
+font-size:28px;
+text-align:center;
+}
+
+.form-card{
+max-width:420px;
+padding:30px;
+}
+
+}
+
+@media (max-width: 480px){
+
+.navbar{
+padding:10px 20px;
+}
+
+.logo{
+font-size:18px;
+}
+
+.menu-list{
+flex-direction:column;
+gap:10px;
+}
+
+.section-title{
+font-size:24px;
+}
+
+.form-card{
+width:95%;
+padding:25px;
+}
+
+.input-container{
+padding:12px 16px;
+}
+
+.btn-primary{
+padding:12px;
+font-size:14px;
+}
+
+}
+
+.hero{
+
+min-height:100vh;
+
+background-size:cover;
+
+background-position:center;
+
+padding:40px 15px;
+
 }

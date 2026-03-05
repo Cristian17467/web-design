@@ -2,184 +2,200 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/styles.css" >
-    <title>Registro de Usuario</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/styles.css">
+<link rel="icon" href="/assets/img/logo.png" type="image/png">
+<title>Registro de Usuario</title>
+
+<link rel="stylesheet" href="styles.css">
+
 </head>
 
 <body class="page">
 
-    <!-- Encabezado principal -->
-    <header class="header">
-        <nav class="navbar">
+<header class="navbar">
 
-            <div class="navbar__logo">
-                <h1 class="logo">ModernForms</h1>
-            </div>
+    <div class="nav-container">
 
-            <ul class="navbar__menu">
-                <li class="menu__item">
-                    <a class="menu__link" href="#">Inicio</a>
+       <div class="logo">
+
+    <img src="/assets/img/logo.png" alt="Logo ModernForms" class="logo-img">
+
+    <span>ModernForms</span>
+
+</div>
+
+        <nav class="menu">
+            <ul class="menu-list">
+
+                <li class="menu-item">
+                    <a href="#" class="menu-link">Inicio</a>
                 </li>
 
-                <li class="menu__item">
-                    <a class="menu__link" href="#">Servicios</a>
+                <li class="menu-item">
+                    <a href="#" class="menu-link">Servicios</a>
                 </li>
 
-                <li class="menu__item">
-                    <a class="menu__link" href="#">Contacto</a>
+                <li class="menu-item">
+                    <a href="#" class="menu-link">Contacto</a>
                 </li>
+
             </ul>
-
         </nav>
-    </header>
 
-    <!-- Contenido principal -->
-    <main class="main-content">
+    </div>
 
-        <section class="register-section">
+</header>
 
-            <header class="section-header">
-                <h2 class="section-title">Registro de Usuario</h2>
-            </header>
 
-            <!-- Tarjeta del formulario -->
-            <article class="form-card">
+<main class="hero">
 
-                <header class="form-card__header">
-                    <h3 class="form-title">Crea tu Cuenta</h3>
-                    <p class="form-subtitle">Regístrate para comenzar</p>
-                </header>
+<h2 class="section-title">Registro de Usuario</h2>
 
-                <!-- Formulario -->
-                <form class="form">
+<section class="register-section">
 
-                    <fieldset class="form-group">
+<article class="form-card">
 
-                        <!-- Nombre -->
-                        <div class="form-field">
-                            <label class="form-label" for="nombre">
-                                Nombre Completo
-                            </label>
+<header class="form-card__header">
+<h3 class="form-title">Crea tu Cuenta</h3>
+<p class="form-subtitle">Regístrate para comenzar</p>
+</header>
 
-                            <div class="input-container">
-                                <span class="input-icon">👤</span>
 
-                                <input
-                                    class="form-input"
-                                    type="text"
-                                    id="nombre"
-                                    name="nombre"
-                                    placeholder="Ingresa tu nombre completo">
-                            </div>
-                        </div>
+<form class="form">
 
-                        <!-- Correo -->
-                        <div class="form-field">
-                            <label class="form-label" for="correo">
-                                Correo Electrónico
-                            </label>
+<div class="form-field">
 
-                            <div class="input-container">
-                                <span class="input-icon">✉</span>
+<label class="form-label">Nombre Completo</label>
 
-                                <input
-                                    class="form-input"
-                                    type="email"
-                                    id="correo"
-                                    name="correo"
-                                    placeholder="ejemplo@correo.com">
-                            </div>
-                        </div>
+<div class="input-container">
 
-                        <!-- Contraseña -->
-                        <div class="form-field">
-                            <label class="form-label" for="password">
-                                Contraseña
-                            </label>
+<span class="material-symbols-outlined input-icon">
+person
+</span>
 
-                            <div class="input-container">
-                                <span class="input-icon">🔒</span>
+<input
+class="form-input"
+type="text"
+placeholder="Juan Pérez">
 
-                                <input
-                                    class="form-input"
-                                    type="password"
-                                    id="password"
-                                    name="password"
-                                    placeholder="Mínimo 8 caracteres">
+</div>
 
-                                <button
-                                    type="button"
-                                    class="show-password">
-                                    Mostrar
-                                </button>
-                            </div>
-                        </div>
+</div>
 
-                        <!-- Fecha -->
-                        <div class="form-field">
-                            <label class="form-label" for="fecha">
-                                Fecha de Nacimiento
-                            </label>
 
-                            <div class="input-container">
-                                <span class="input-icon">📅</span>
+<div class="form-field">
 
-                                <input
-                                    class="form-input"
-                                    type="date"
-                                    id="fecha"
-                                    name="fecha">
-                            </div>
-                        </div>
+<label class="form-label">Correo Electrónico</label>
 
-                        <!-- Teléfono -->
-                        <div class="form-field">
-                            <label class="form-label" for="telefono">
-                                Número de Teléfono
-                            </label>
+<div class="input-container">
 
-                            <div class="input-container">
-                                <span class="input-icon">📞</span>
+<span class="material-symbols-outlined input-icon">
+mail
+</span>
 
-                                <input
-                                    class="form-input"
-                                    type="tel"
-                                    id="telefono"
-                                    name="telefono"
-                                    placeholder="+52">
-                            </div>
-                        </div>
+<input
+class="form-input"
+type="email"
+placeholder="juan.perez@email.com">
 
-                    </fieldset>
+</div>
 
-                    <!-- Botón -->
-                    <div class="form-actions">
-                        <button
-                            class="btn btn-primary"
-                            type="submit">
-                            Registrarse Ahora
-                        </button>
-                    </div>
+</div>
 
-                </form>
 
-                <!-- Pie del formulario -->
-                <footer class="form-footer">
-                    <p class="login-text">
-                        Ya tengo cuenta.
-                        <a class="login-link" href="#">
-                            Iniciar Sesión
-                        </a>
-                    </p>
-                </footer>
+<div class="form-field">
 
-            </article>
+<label class="form-label">Contraseña</label>
 
-        </section>
+<div class="input-container">
 
-    </main>
+<span class="material-symbols-outlined input-icon">
+lock
+</span>
+
+<input
+class="form-input"
+type="password"
+placeholder="Mínimo 8 caracteres">
+
+<button type="button" class="show-password">Mostrar</button>
+
+<span class="material-symbols-outlined show-icon">
+visibility
+</span>
+
+</div>
+
+</div>
+
+
+<div class="form-field">
+
+<label class="form-label">Fecha de Nacimiento</label>
+
+<div class="input-container">
+
+<span class="material-symbols-outlined input-icon">
+calendar_month
+</span>
+
+<input
+class="form-input"
+type="text"
+placeholder="DD/MM/AAAA">
+
+</div>
+
+</div>
+
+
+<div class="form-field">
+
+<label class="form-label">Número de Teléfono</label>
+
+<div class="input-container">
+
+<span class="material-symbols-outlined input-icon">
+call
+</span>
+
+<input
+class="form-input"
+type="tel"
+placeholder="+52 55 1234 5678">
+
+</div>
+
+</div>
+
+
+<div class="form-actions">
+
+<button class="btn btn-primary">
+Registrarse Ahora
+</button>
+
+</div>
+
+</form>
+
+<footer class="form-footer">
+
+<p>
+Ya tengo cuenta.
+<a class="login-link">Iniciar Sesión</a>
+</p>
+
+</footer>
+
+</article>
+
+</section>
+
+</main>
 
 </body>
 
