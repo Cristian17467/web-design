@@ -2,62 +2,86 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Formulario de Contacto</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario</title>
 </head>
+
 <body>
 
-<!-- Contenedor principal -->
-<div>
+    <!-- Encabezado -->
+    <header>
+        <nav>
+            <h1>ModernForms</h1>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <!-- Sección de detalles de contacto -->
-    <aside>
-        <h2>Detalles de Contacto</h2>
-        <p>📍 Location de Empresa</p>
-        <p>📞 [+52 771 125 9985]</p>
-        <p>✉ Cristian@gmail.com</p>
-        <p>
-            <a href="#">Facebook</a>
-            <a href="#">Instagram</a>
-        </p>
-    </aside>
+    <!-- Contenido principal -->
+    <main>
 
-    <!-- Sección del formulario de contacto -->
-    <section>
-        <form action="#" method="post">
+        <section>
+            <header>
+                <h2>Registro de Usuario</h2>
+            </header>
 
-            <div>
-                <label for="nombre">Nombre Completo</label><br>
-                <input type="text" id="nombre" name="nombre" placeholder="Nombre completo">
-            </div>
+            <!-- Tarjeta del formulario -->
+            <article>
 
-            <div>
-                <label for="correo">Correo Electrónico</label><br>
-                <input type="email" id="correo" name="correo" placeholder="Correo electrónico">
-            </div>
+                <header>
+                    <h3>Crea tu Cuenta</h3>
+                    <p>Regístrate para comenzar</p>
+                </header>
 
-            <div>
-                <label for="telefono">Número de Teléfono</label><br>
-                <input type="tel" id="telefono" name="telefono" placeholder="Número de teléfono">
-            </div>
+                <form>
 
-            <div>
-                <label for="asunto">Asunto</label><br>
-                <input type="text" id="asunto" name="asunto" placeholder="Asunto">
-            </div>
+                    <fieldset>
 
-            <div>
-                <label for="mensaje">Mensaje</label><br>
-                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí"></textarea>
-            </div>
+                        <div>
+                            <label for="nombre">Nombre Completo</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo">
+                        </div>
 
-            <div>
-                <button type="submit">Enviar Mensaje</button>
-            </div>
+                        <div>
+                            <label for="correo">Correo Electrónico</label>
+                            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+                        </div>
 
-        </form>
-    </section>
+                        <div>
+                            <label for="password">Contraseña</label>
+                            <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres">
+                        </div>
 
-</div>
+                        <div>
+                            <label for="fecha">Fecha de Nacimiento</label>
+                            <input type="date" id="fecha" name="fecha">
+                        </div>
+
+                        <div>
+                            <label for="telefono">Número de Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+52">
+                        </div>
+
+                    </fieldset>
+
+                    <div>
+                        <button type="submit">Registrarse Ahora</button>
+                    </div>
+
+                </form>
+
+                <footer>
+                    <p>Ya tengo cuenta. <a href="#">Iniciar Sesión</a></p>
+                </footer>
+
+            </article>
+
+        </section>
+
+    </main>
 
 </body>
 </html>
