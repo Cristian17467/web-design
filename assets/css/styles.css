@@ -1,0 +1,187 @@
+/* Reset básico */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Estilos generales de la página */
+.page{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f6f9;
+    color:#333;
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+.header{
+    background:#e9ecef;
+    border-bottom:1px solid #cfd4da;
+    padding:10px 0;
+}
+
+.navbar{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.navbar__menu{
+    list-style:none;
+    display:flex;
+}
+
+.menu__item{
+    margin-left:15px;
+}
+
+.menu__link{
+    text-decoration:none;
+    padding:8px 15px;
+    border:1px solid #cfd4da;
+    background:#f8f9fa;
+    color:#333;
+    border-radius:4px;
+    transition:0.3s;
+}
+
+.menu__link:hover{
+    background:#dee2e6;
+}
+
+/* ---------------- MAIN ---------------- */
+
+.main-content{
+    padding:40px 20px;
+}
+
+/* título principal */
+.section-title{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:30px;
+}
+
+/* ---------------- FORM CARD ---------------- */
+
+.form-card{
+    width:400px;
+    margin:auto;
+    background:white;
+    border:1px solid #dcdcdc;
+    padding:30px;
+    border-radius:6px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* encabezado */
+.form-card__header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-title{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+.form-subtitle{
+    color:#6c757d;
+}
+
+/* ---------------- FORMULARIO ---------------- */
+
+.form-group{
+    border:none;
+}
+
+.form-field{
+    margin-bottom:18px;
+}
+
+.form-label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:600;
+}
+
+/* contenedor del input */
+.input-container{
+    display:flex;
+    align-items:center;
+    border:1px solid #ced4da;
+    border-radius:4px;
+    padding:8px;
+    background:#fff;
+}
+
+/* iconos */
+.input-icon{
+    margin-right:8px;
+    font-size:16px;
+}
+
+/* inputs */
+.form-input{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:14px;
+}
+
+/* botón mostrar contraseña */
+.show-password{
+    background:none;
+    border:none;
+    color:#6c757d;
+    cursor:pointer;
+}
+
+/* ---------------- BOTONES ---------------- */
+
+.form-actions{
+    margin-top:10px;
+}
+
+.btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:4px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* botón estilo bootstrap */
+.btn-primary{
+    background:#0d6efd;
+    color:white;
+    transition:0.3s;
+}
+
+.btn-primary:hover{
+    background:#0b5ed7;
+}
+
+/* ---------------- FOOTER FORM ---------------- */
+
+.form-footer{
+    margin-top:20px;
+    text-align:center;
+}
+
+.login-link{
+    text-decoration:none;
+    color:#0d6efd;
+}
+
+.login-link:hover{
+    text-decoration:underline;
+}
